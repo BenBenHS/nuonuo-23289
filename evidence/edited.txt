@@ -1,0 +1,31 @@
+ASSETS | paths=0 | mesh=128 curve=26 materials=12 cameras=5 lights=5
+POSE | mode=task raw=+10.00000 evaluated=+10.00000 deg | moving=51 fixed=102
+SWEEP | input=-20 evaluated=-12.0000 deg | overlap=0
+SWEEP | input=-12 evaluated=-12.0000 deg | overlap=0
+SWEEP | input=-11 evaluated=-11.0000 deg | overlap=0
+SWEEP | input=-10 evaluated=-10.0000 deg | overlap=0
+SWEEP | input= -9 evaluated= -9.0000 deg | overlap=0
+SWEEP | input= -8 evaluated= -8.0000 deg | overlap=0
+SWEEP | input= -7 evaluated= -7.0000 deg | overlap=0
+SWEEP | input= -6 evaluated= -6.0000 deg | overlap=0
+SWEEP | input= -5 evaluated= -5.0000 deg | overlap=0
+SWEEP | input= -4 evaluated= -4.0000 deg | overlap=0
+SWEEP | input= -3 evaluated= -3.0000 deg | overlap=0
+SWEEP | input= -2 evaluated= -2.0000 deg | overlap=0
+SWEEP | input= -1 evaluated= -1.0000 deg | overlap=0
+SWEEP | input= +0 evaluated= +0.0000 deg | overlap=0
+SWEEP | input= +1 evaluated= +1.0000 deg | overlap=0
+SWEEP | input= +2 evaluated= +2.0000 deg | overlap=0
+SWEEP | input= +3 evaluated= +3.0000 deg | overlap=0
+SWEEP | input= +4 evaluated= +4.0000 deg | overlap=0
+SWEEP | input= +5 evaluated= +5.0000 deg | overlap=0
+SWEEP | input= +6 evaluated= +6.0000 deg | overlap=0
+SWEEP | input= +7 evaluated= +7.0000 deg | overlap=0
+SWEEP | input= +8 evaluated= +8.0000 deg | overlap=0
+SWEEP | input= +9 evaluated= +9.0000 deg | overlap=0
+SWEEP | input=+10 evaluated=+10.0000 deg | overlap=0
+SWEEP | input=+11 evaluated=+11.0000 deg | overlap=0
+SWEEP | input=+12 evaluated=+12.0000 deg | overlap=0
+SWEEP | input=+20 evaluated=+12.0000 deg | overlap=0
+FIT | tested_pairs=389 radial_min=0.4977 mm axial_min=0.5500 mm | samples=27
+PASS | task

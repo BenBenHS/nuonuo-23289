@@ -1,0 +1,8 @@
+original | base | exit=0 | PASS | base
+original-as-task | task | exit=1 | FAIL | expected +10 deg, evaluated +0.00000
+edited | task | exit=0 | PASS | task
+edited-as-base | base | exit=1 | FAIL | expected +0 deg, evaluated +10.00000
+opposite | task | exit=1 | FAIL | expected +10 deg, evaluated -10.00000
+over-limit | task | exit=1 | FAIL | expected +10 deg, evaluated +12.00000
+eye-offset | task | exit=1 | FAIL | R.F.Eye unexpected world transform
+constraint-muted | task | exit=1 | FAIL | R.PITCH constraint state
